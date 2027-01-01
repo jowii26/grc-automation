@@ -1,0 +1,137 @@
+{
+  "company": "Prairie Ridge Logistics",
+  "employee_count": 25,
+  "scan_date": "2026-12-31T08:00:00-06:00",
+  "accounts": [
+    {
+      "username": "admin.jcarter",
+      "role": "admin",
+      "enabled": true,
+      "mfa_enabled": true,
+      "last_login": "2026-12-30"
+    },
+    {
+      "username": "admin.mlopez",
+      "role": "admin",
+      "enabled": true,
+      "mfa_enabled": false,
+      "last_login": "2026-12-29"
+    },
+    {
+      "username": "admin.tnguyen",
+      "role": "admin",
+      "enabled": true,
+      "mfa_enabled": true,
+      "last_login": "2026-12-30"
+    },
+    {
+      "username": "bhall",
+      "role": "user",
+      "enabled": true,
+      "mfa_enabled": true,
+      "last_login": "2026-12-30"
+    },
+    {
+      "username": "dkim",
+      "role": "user",
+      "enabled": true,
+      "mfa_enabled": true,
+      "last_login": "2026-12-28"
+    },
+    {
+      "username": "ebrooks",
+      "role": "user",
+      "enabled": true,
+      "mfa_enabled": true,
+      "last_login": "2026-09-02"
+    },
+    {
+      "username": "gpatel",
+      "role": "user",
+      "enabled": true,
+      "mfa_enabled": true,
+      "last_login": "2026-12-30"
+    },
+    {
+      "username": "jreed",
+      "role": "user",
+      "enabled": true,
+      "mfa_enabled": true,
+      "last_login": "2026-12-23"
+    },
+    {
+      "username": "kmorris",
+      "role": "user",
+      "enabled": true,
+      "mfa_enabled": true,
+      "last_login": "2026-12-29"
+    },
+    {
+      "username": "swright",
+      "role": "user",
+      "enabled": true,
+      "mfa_enabled": true,
+      "last_login": "2026-12-30"
+    }
+  ],
+  "network_devices": [
+    {
+      "name": "FW-01",
+      "type": "firewall",
+      "telnet_enabled": false,
+      "ssh_enabled": true,
+      "logging_enabled": true,
+      "log_retention_days": 90
+    },
+    {
+      "name": "SW-01",
+      "type": "switch",
+      "telnet_enabled": true,
+      "ssh_enabled": true,
+      "logging_enabled": true,
+      "log_retention_days": 90
+    },
+    {
+      "name": "SW-02",
+      "type": "switch",
+      "telnet_enabled": false,
+      "ssh_enabled": true,
+      "logging_enabled": true,
+      "log_retention_days": 90
+    }
+  ],
+  "servers": [
+    {
+      "name": "FILE-01",
+      "type": "server",
+      "telnet_enabled": false,
+      "ssh_enabled": true,
+      "logging_enabled": true,
+      "log_retention_days": 90,
+      "critical": true,
+      "last_backup": "2026-12-31T02:00:00-06:00"
+    },
+    {
+      "name": "APP-01",
+      "type": "server",
+      "telnet_enabled": false,
+      "ssh_enabled": true,
+      "logging_enabled": true,
+      "log_retention_days": 90,
+      "critical": true,
+      "last_backup": "2026-12-28T02:00:00-06:00"
+    }
+  ],
+  "storage": [
+    {
+      "name": "customer-records",
+      "sensitive": true,
+      "encrypted": true
+    },
+    {
+      "name": "marketing-public",
+      "sensitive": false,
+      "encrypted": false
+    }
+  ]
+}
