@@ -1,6 +1,6 @@
 # Automated Compliance Assessment
 
-A small GRC engineering project that checks a fictional company, Prairie Ridge Logistics, against a security policy mapped to NIST CSF 2.0. The company and all data are simulated.
+A GRC project that checks a fictional company against security policies. The company and all data are simulated.
 
 ## Why I built it
 
@@ -45,14 +45,11 @@ In a second terminal:
 
 Tests: `.venv\Scripts\python -m pytest -v`
 
-On a Mac, create the environment with `python3` and use `.venv/bin/python` in place of `.venv\Scripts\python`.
-
 ## Demo
-
-1. Copy `company_original.json` over `company.json`.
-2. Run a scan and open a failed control.
-3. Fix it in `company.json` and save.
-4. Scan again to show it pass and the finding close.
+ 
+1. Run a scan and open a failed control.
+2. Fix it in `company.json` and save.
+3. Scan again to show it pass and the finding close.
 
 ## Limits
 
