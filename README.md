@@ -1,3 +1,5 @@
+<img width="1240" height="549" alt="Screenshot_31-12-2026_214418_localhost" src="https://github.com/user-attachments/assets/7be7f885-650d-4df9-8c72-ef0ab5174099" />
+
 # Automated Compliance Assessment
 
 A small GRC engineering project that checks a fictional company, Prairie Ridge Logistics, against a security policy mapped to NIST CSF 2.0. The company and all data are simulated.
