@@ -2,7 +2,7 @@
 
 # Automated Compliance Assessment
 
-A small GRC engineering project that checks a fictional company, Prairie Ridge Logistics, against a security policy mapped to NIST CSF 2.0. The company and all data are simulated.
+A GRC project that checks a fictional company against security policies. The company and all data are simulated.
 
 ## Why I built it
 
